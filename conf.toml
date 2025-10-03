@@ -1,0 +1,15 @@
+# Relative or absolute path to DB
+database = "./data/data.duckdb"
+
+# Polling rate in seconds
+poll_seconds = 60
+
+# API Endpoints
+endpoints = [
+  "http://localhost:9000/metrics.json",
+  "http://localhost:9001/state"
+]
+
+# Keys to omit (use flattened names for nested fields, e.g. "object_tracker.rot_current_pos.az")
+omit = [
+]
